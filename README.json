@@ -6,7 +6,7 @@
         {
           "node_type": "item",
           "title": "zarazhangrui/frontend-slides",
-          "description": "用于创建动画 HTML 演示、并将 PowerPoint 转为网页幻灯片的 skill。 HTML-first, 转换, PDF 源码可编辑 Skill 33,021",
+          "description": "用于创建动画 HTML 演示、并将 PowerPoint 转为网页幻灯片的 skill。 HTML-first, 转换, PDF 源码可编辑 Skill 33,060",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -19,7 +19,7 @@
             "open_issues": 71,
             "owner": "zarazhangrui",
             "repo": "frontend-slides",
-            "stars": 33022,
+            "stars": 33063,
             "topics": [
               "ai-slides",
               "anthropic",
@@ -38,7 +38,7 @@
         {
           "node_type": "item",
           "title": "alchaincyf/huashu-design",
-          "description": "Claude Code 的 HTML 原生设计 skill，覆盖高保真原型、幻灯片、动画、评审体系和 MP4 导出。 HTML-first, PDF, 视频 部分可编辑 Skill 31,138",
+          "description": "Claude Code 的 HTML 原生设计 skill，覆盖高保真原型、幻灯片、动画、评审体系和 MP4 导出。 HTML-first, PDF, 视频 部分可编辑 Skill 31,185",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -51,7 +51,7 @@
             "open_issues": 0,
             "owner": "alchaincyf",
             "repo": "huashu-design",
-            "stars": 31138,
+            "stars": 31189,
             "topics": [
               "agent-skills",
               "ai-design",
@@ -80,7 +80,7 @@
         {
           "node_type": "item",
           "title": "op7418/guizang-ppt-skill",
-          "description": "用于生成精致 HTML 幻灯片的 AI-agent skill，内置杂志风、瑞士风布局、图片提示词、社媒封面和演示运行时。 HTML-first, 模板, 图片式 源码可编辑 Skill 30,528",
+          "description": "用于生成精致 HTML 幻灯片的 AI-agent skill，内置杂志风、瑞士风布局、图片提示词、社媒封面和演示运行时。 HTML-first, 模板, 图片式 源码可编辑 Skill 30,558",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -93,7 +93,7 @@
             "open_issues": 52,
             "owner": "op7418",
             "repo": "guizang-ppt-skill",
-            "stars": 30528,
+            "stars": 30561,
             "topics": [
               "ai-agent",
               "claude-code",
@@ -113,7 +113,7 @@
         {
           "node_type": "item",
           "title": "tw93/Kami",
-          "description": "带有排版规则和文档模板的 agent skill，包含幻灯片，可将 HTML 渲染为 PDF 或 PNG，并导出可编辑 PowerPoint。 HTML-first, 模板, PDF, MCP 部分可编辑 Skill 12,653",
+          "description": "带有排版规则和文档模板的 agent skill，包含幻灯片，可将 HTML 渲染为 PDF 或 PNG，并导出可编辑 PowerPoint。 HTML-first, 模板, PDF, MCP 部分可编辑 Skill 12,658",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -126,7 +126,7 @@
             "open_issues": 0,
             "owner": "tw93",
             "repo": "Kami",
-            "stars": 12653,
+            "stars": 12660,
             "topics": [
               "agent-skills",
               "ai-agents",
@@ -143,7 +143,7 @@
         {
           "node_type": "item",
           "title": "presenton/presenton",
-          "description": "开源 AI 演示生成器和 API，支持 PPTX/PDF 导出。 HTML-first, 应用, 后端, MCP, 模板 可编辑 MCP 12,073",
+          "description": "开源 AI 演示生成器和 API，支持 PPTX/PDF 导出。 HTML-first, 应用, 后端, MCP, 模板 可编辑 MCP 12,079",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -156,7 +156,7 @@
             "open_issues": 34,
             "owner": "presenton",
             "repo": "presenton",
-            "stars": 12073,
+            "stars": 12080,
             "topics": [
               "ai-agent",
               "ai-presentation",
@@ -174,7 +174,7 @@
         {
           "node_type": "item",
           "title": "lewislulu/html-ppt-skill",
-          "description": "HTML PPT Studio agent skill，提供 24 套主题、31 种布局和 20+ 动画，用于制作专业网页演示。 HTML-first, 模板 源码可编辑 Skill 9,228",
+          "description": "HTML PPT Studio agent skill，提供 24 套主题、31 种布局和 20+ 动画，用于制作专业网页演示。 HTML-first, 模板 源码可编辑 Skill 9,239",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -187,7 +187,7 @@
             "open_issues": 14,
             "owner": "lewislulu",
             "repo": "html-ppt-skill",
-            "stars": 9228,
+            "stars": 9239,
             "topics": []
           },
           "first_seen": "2026-08-29T02:28:16.028Z"
@@ -195,7 +195,7 @@
         {
           "node_type": "item",
           "title": "1weiho/open-slide",
-          "description": "为 agent 设计的 slide framework，每页可作为 React 组件，并支持由 agent 根据反馈迭代修改。 HTML-first, 应用, PDF 源码可编辑 Skill 9,944",
+          "description": "为 agent 设计的 slide framework，每页可作为 React 组件，并支持由 agent 根据反馈迭代修改。 HTML-first, 应用, PDF 源码可编辑 Skill 9,951",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -204,11 +204,11 @@
             "id": 1221509404,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-27T14:03:02Z",
-            "open_issues": 115,
+            "last_commit": "2026-11-28T16:09:17Z",
+            "open_issues": 117,
             "owner": "open-slide",
             "repo": "open-slide",
-            "stars": 9944,
+            "stars": 9953,
             "topics": [
               "agent",
               "react",
@@ -220,7 +220,7 @@
         {
           "node_type": "item",
           "title": "chuspeeism/dashi-ppt-skill",
-          "description": "用于生成浏览器可编辑演示文稿的 Agent skill，提供多套视觉主题，并支持导出 HTML、PDF 和可编辑 PPTX。 HTML-first, Editor, 转换, 模板 可编辑 Skill 11,257",
+          "description": "用于生成浏览器可编辑演示文稿的 Agent skill，提供多套视觉主题，并支持导出 HTML、PDF 和可编辑 PPTX。 HTML-first, Editor, 转换, 模板 可编辑 Skill 11,276",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -233,7 +233,7 @@
             "open_issues": 17,
             "owner": "chuspeeism",
             "repo": "dashi-ppt-skill",
-            "stars": 11258,
+            "stars": 11277,
             "topics": [
               "agent-skill",
               "ai-agent",
@@ -256,7 +256,7 @@
         {
           "node_type": "item",
           "title": "zarazhangrui/beautiful-html-templates",
-          "description": "面向 coding agent 的可复用 HTML 幻灯片模板库，提供模板索引以及选择和改编 deck 的操作指南。 HTML-first, 模板, Agent 源码可编辑 否 5,071",
+          "description": "面向 coding agent 的可复用 HTML 幻灯片模板库，提供模板索引以及选择和改编 deck 的操作指南。 HTML-first, 模板, Agent 源码可编辑 否 5,078",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -269,7 +269,7 @@
             "open_issues": 1,
             "owner": "zarazhangrui",
             "repo": "beautiful-html-templates",
-            "stars": 5071,
+            "stars": 5078,
             "topics": []
           },
           "first_seen": "2026-08-29T02:28:16.028Z"
@@ -277,7 +277,7 @@
         {
           "node_type": "item",
           "title": "sligter/LandPPT",
-          "description": "基于 LLM 的演示生成平台，可把文档转换为专业 PPT，并支持模板、样式和多模型选择。 HTML-first, 应用, 图片式, PDF, 视频 部分可编辑 否 3,654",
+          "description": "基于 LLM 的演示生成平台，可把文档转换为专业 PPT，并支持模板、样式和多模型选择。 HTML-first, 应用, 图片式, PDF, 视频 部分可编辑 否 3,651",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -286,7 +286,7 @@
             "id": 1010085052,
             "language": "Python",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-27T07:06:35Z",
+            "last_commit": "2026-11-28T06:30:14Z",
             "open_issues": 4,
             "owner": "sligter",
             "repo": "LandPPT",
@@ -302,7 +302,7 @@
         {
           "node_type": "item",
           "title": "allweonedev/presentation-ai",
-          "description": "开源 Gamma 风格 AI 演示生成器，支持主题、编辑和 PowerPoint 导出。 HTML-first, 应用, 模板 部分可编辑 否 3,085",
+          "description": "开源 Gamma 风格 AI 演示生成器，支持主题、编辑和 PowerPoint 导出。 HTML-first, 应用, 模板 部分可编辑 否 3,086",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -315,7 +315,7 @@
             "open_issues": 2,
             "owner": "allweonedev",
             "repo": "presentation-ai",
-            "stars": 3085,
+            "stars": 3086,
             "topics": [
               "ai",
               "all-in-one",
@@ -336,7 +336,7 @@
         {
           "node_type": "item",
           "title": "carnot-tech/jinba-consulting-pptx-skill",
-          "description": "咨询风格 skill，组装 16:9 HTML 幻灯片部件并检查版式规则，用 Chrome 打印 PDF，并在需要时转换为可编辑 PowerPoint。 HTML-first, 模板, PDF, 转换 部分可编辑 Skill 1,676",
+          "description": "咨询风格 skill，组装 16:9 HTML 幻灯片部件并检查版式规则，用 Chrome 打印 PDF，并在需要时转换为可编辑 PowerPoint。 HTML-first, 模板, PDF, 转换 部分可编辑 Skill 1,677",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -349,7 +349,7 @@
             "open_issues": 6,
             "owner": "carnot-tech",
             "repo": "jinba-consulting-pptx-skill",
-            "stars": 1676,
+            "stars": 1677,
             "topics": []
           },
           "first_seen": "2026-11-19T01:31:34.677Z"
@@ -357,7 +357,7 @@
         {
           "node_type": "item",
           "title": "feimacode/open-design-agent-kit",
-          "description": "用于生成 HTML 海报、社媒图、落地页和幻灯片的 agent 设计套件，可导出 PDF，以及图片式或可编辑 PowerPoint。 HTML-first, MCP, PDF, 模板, 转换 部分可编辑 Skill 1,208",
+          "description": "用于生成 HTML 海报、社媒图、落地页和幻灯片的 agent 设计套件，可导出 PDF，以及图片式或可编辑 PowerPoint。 HTML-first, MCP, PDF, 模板, 转换 部分可编辑 Skill 1,215",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -370,7 +370,7 @@
             "open_issues": 14,
             "owner": "feimacode",
             "repo": "open-design-agent-kit",
-            "stars": 1208,
+            "stars": 1215,
             "topics": [
               "agent-skills",
               "ai-design",
@@ -399,7 +399,7 @@
         {
           "node_type": "item",
           "title": "op7418/dsh-guizang-design",
-          "description": "DeepSeek Harness 插件，网页 PPT 工作流打包了 guizang-ppt-skill 的快照并输出单个 HTML 文件，同时包含同一设计系统下的图文卡片和网页排版 skill；采用 AGPL-3.0。 HTML-first, Plugin, 模板 源码可编辑 Skill 1,085",
+          "description": "DeepSeek Harness 插件，网页 PPT 工作流打包了 guizang-ppt-skill 的快照并输出单个 HTML 文件，同时包含同一设计系统下的图文卡片和网页排版 skill；采用 AGPL-3.0。 HTML-first, Plugin, 模板 源码可编辑 Skill 1,095",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -412,7 +412,7 @@
             "open_issues": 8,
             "owner": "op7418",
             "repo": "dsh-guizang-design",
-            "stars": 1085,
+            "stars": 1097,
             "topics": [
               "deepseek-harness",
               "design-system",
@@ -421,6 +421,48 @@
             ]
           },
           "first_seen": "2026-11-19T01:31:34.677Z"
+        },
+        {
+          "node_type": "item",
+          "title": "CRui5in/paper-ppt-agent",
+          "description": "把论文 PDF 或 TeX 规划为 SVG 幻灯片、审查后再用 python-pptx 转成可编辑 PowerPoint 的网页应用；可调用本机 Claude Code 或 Codex，内置 PPTist 编辑器，采用 AGPL-3.0。 HTML-first, Academic, 转换, 应用, PPTX-native 可编辑 否 1,071",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Generate editable PPT decks from paper PDFs or LaTeX sources",
+            "homepage": null,
+            "id": 1211449139,
+            "language": "Python",
+            "license": "AGPL-3.0",
+            "last_commit": "2026-11-02T07:20:58Z",
+            "open_issues": 11,
+            "owner": "CRui5in",
+            "repo": "paper-ppt-agent",
+            "stars": 1070,
+            "topics": []
+          },
+          "first_seen": "2026-11-29T00:50:40.070Z"
+        },
+        {
+          "node_type": "item",
+          "title": "zengwenliang416/ppt-agent",
+          "description": "通过 /ppt-agent:ppt 调用的 Claude 插件，输出 1280x720 Bento Grid SVG 幻灯片和 HTML 预览。没有许可证文件，README.md 只写了 MIT。 HTML-first, Plugin, 模板 源码可编辑 Skill 831",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": null,
+            "homepage": null,
+            "id": 1187945122,
+            "language": "HTML",
+            "license": null,
+            "last_commit": "2026-11-14T14:58:35Z",
+            "open_issues": 1,
+            "owner": "zengwenliang416",
+            "repo": "ppt-agent",
+            "stars": 831,
+            "topics": []
+          },
+          "first_seen": "2026-11-29T00:50:40.070Z"
         },
         {
           "node_type": "item",
@@ -446,7 +488,7 @@
         {
           "node_type": "item",
           "title": "sunbigfly/ppt-agent-skills",
-          "description": "代码驱动的演示文稿生成框架，强调像构建软件工程一样生成演示文稿。 HTML-first, 图片式, 自动化 部分可编辑 Skill 930",
+          "description": "代码驱动的演示文稿生成框架，强调像构建软件工程一样生成演示文稿。 HTML-first, 图片式, 自动化 部分可编辑 Skill 931",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -459,7 +501,7 @@
             "open_issues": 3,
             "owner": "sunbigfly",
             "repo": "ppt-agent-skills",
-            "stars": 930,
+            "stars": 931,
             "topics": [
               "ai-agents",
               "html-to-pptx",
@@ -498,8 +540,34 @@
         },
         {
           "node_type": "item",
+          "title": "minorun365/minorun-marp-skill",
+          "description": "面向日语 Marp 演讲幻灯片的 Claude Code skill，包含叙事、图形和深色主题规则，并通过 Marp CLI 导出和检查。 HTML-first, Markdown, QA 源码可编辑 Skill 430",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Marpで登壇スライドを作るClaude Codeスキル",
+            "homepage": null,
+            "id": 1378383745,
+            "language": "Python",
+            "license": "Apache-2.0",
+            "last_commit": "2026-11-25T03:32:26Z",
+            "open_issues": 0,
+            "owner": "minorun365",
+            "repo": "minorun-marp-skill",
+            "stars": 430,
+            "topics": [
+              "agent-skills",
+              "claude-code",
+              "marp",
+              "presentation"
+            ]
+          },
+          "first_seen": "2026-11-29T00:50:40.070Z"
+        },
+        {
+          "node_type": "item",
           "title": "thePlannerIvan/planners-ppt-hell",
-          "description": "面向策划的 skill，先把每页画成 SVG，在网页审阅台修改后，再用 python-pptx 把几何结构转换成原生可编辑 PowerPoint；采用 AGPL-3.0。 HTML-first, PPTX-native, 转换, 模板 可编辑 Skill 249",
+          "description": "面向策划的 skill，先把每页画成 SVG，在网页审阅台修改后，再用 python-pptx 把几何结构转换成原生可编辑 PowerPoint；采用 AGPL-3.0。 HTML-first, PPTX-native, 转换, 模板 可编辑 Skill 250",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -512,7 +580,7 @@
             "open_issues": 0,
             "owner": "thePlannerIvan",
             "repo": "planners-ppt-hell",
-            "stars": 249,
+            "stars": 250,
             "topics": [
               "agent-skills",
               "claude-skills",
@@ -527,7 +595,7 @@
         {
           "node_type": "item",
           "title": "code-on-sunday/slide-deck-generator",
-          "description": "用 React、Vite 和 Framer Motion 生成可交互浏览器幻灯片应用的 AI skill。 HTML-first, React, Interactive, 模板 源码可编辑 Skill 153",
+          "description": "用 React、Vite 和 Framer Motion 生成可交互浏览器幻灯片应用的 AI skill。 HTML-first, React, Interactive, 模板 源码可编辑 Skill 152",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -548,7 +616,7 @@
         {
           "node_type": "item",
           "title": "Akxan/ppt-agent-skill",
-          "description": "先以 HTML 设计幻灯片、再转换为 SVG 并打包为可编辑 PPTX 的 Claude Code skill。 HTML-first, 转换, 模板, PPTX-native 可编辑 Skill 227",
+          "description": "先以 HTML 设计幻灯片、再转换为 SVG 并打包为可编辑 PPTX 的 Claude Code skill。 HTML-first, 转换, 模板, PPTX-native 可编辑 Skill 238",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -561,7 +629,7 @@
             "open_issues": 0,
             "owner": "Akxan",
             "repo": "ppt-agent-skill",
-            "stars": 227,
+            "stars": 238,
             "topics": [
               "ai-agent",
               "ai-presentation",
@@ -590,7 +658,7 @@
         {
           "node_type": "item",
           "title": "M1n-n9/academic-ppt-master",
-          "description": "将论文和文档制作成 SVG 页面并导出为可编辑 PPTX 的学术演示 skill。 HTML-first, PPTX-native, Academic, 转换, 模板 可编辑 Skill 340",
+          "description": "将论文和文档制作成 SVG 页面并导出为可编辑 PPTX 的学术演示 skill。 HTML-first, PPTX-native, Academic, 转换, 模板 可编辑 Skill 343",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -603,7 +671,7 @@
             "open_issues": 0,
             "owner": "M1n-n9",
             "repo": "academic-ppt-master",
-            "stars": 340,
+            "stars": 343,
             "topics": []
           },
           "first_seen": "2026-08-29T02:28:16.028Z"
@@ -653,7 +721,7 @@
         {
           "node_type": "item",
           "title": "marp-team/marp-cli",
-          "description": "Marp 命令行工具，可将 Markdown 幻灯片转换为 HTML、PDF、图片和 PowerPoint 文件。 HTML-first, Markdown, 转换 部分可编辑 否 3,953",
+          "description": "Marp 命令行工具，可将 Markdown 幻灯片转换为 HTML、PDF、图片和 PowerPoint 文件。 HTML-first, Markdown, 转换 部分可编辑 否 3,955",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -666,7 +734,7 @@
             "open_issues": 21,
             "owner": "marp-team",
             "repo": "marp-cli",
-            "stars": 3953,
+            "stars": 3955,
             "topics": [
               "cli",
               "deck",
@@ -766,7 +834,7 @@
         {
           "node_type": "item",
           "title": "LearnPrompt/humanize-ppt",
-          "description": "面向观众状态转移的演示规划 skill，支持协调下游渲染器、生成演讲备注并执行交付型 QA。 HTML-first, 自动化, QA, PPTX-native 部分可编辑 Skill 1,002",
+          "description": "面向观众状态转移的演示规划 skill，支持协调下游渲染器、生成演讲备注并执行交付型 QA。 HTML-first, 自动化, QA, PPTX-native 部分可编辑 Skill 1,003",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -779,7 +847,7 @@
             "open_issues": 0,
             "owner": "LearnPrompt",
             "repo": "humanize-ppt",
-            "stars": 1002,
+            "stars": 1003,
             "topics": [
               "ai-workflow",
               "ast",
@@ -795,7 +863,7 @@
         {
           "node_type": "item",
           "title": "NomaDamas/slides-grab",
-          "description": "面向 agent 的 HTML 幻灯片创作工具，提供浏览器编辑、验证与设计门禁、图片式模式和实验性 PPTX 导出。 HTML-first, Editor, QA, 转换, 图片式 源码可编辑 Skill 1,241",
+          "description": "面向 agent 的 HTML 幻灯片创作工具，提供浏览器编辑、验证与设计门禁、图片式模式和实验性 PPTX 导出。 HTML-first, Editor, QA, 转换, 图片式 源码可编辑 Skill 1,240",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -808,7 +876,7 @@
             "open_issues": 7,
             "owner": "NomaDamas",
             "repo": "slides-grab",
-            "stars": 1241,
+            "stars": 1240,
             "topics": [
               "ppt",
               "slides",
@@ -820,7 +888,7 @@
         {
           "node_type": "item",
           "title": "arcsin1/oh-my-ppt",
-          "description": "本地优先的 AI HTML 演示应用，支持文档与 PPTX 导入、可视化编辑、模板、动画和多格式导出。 HTML-first, 应用, Editor, 转换, 视频 可编辑 否 2,729",
+          "description": "本地优先的 AI HTML 演示应用，支持文档与 PPTX 导入、可视化编辑、模板、动画和多格式导出。 HTML-first, 应用, Editor, 转换, 视频 可编辑 否 2,731",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -833,7 +901,7 @@
             "open_issues": 10,
             "owner": "arcsin1",
             "repo": "oh-my-ppt",
-            "stars": 2729,
+            "stars": 2731,
             "topics": [
               "ai-agents",
               "ai-ppt",
@@ -895,7 +963,7 @@
         {
           "node_type": "item",
           "title": "wengzige/html-deck-editor",
-          "description": "HTML deck 转换与编辑工作区，支持浏览器本地处理、AI 辅助适配和面向 agent 修改的 MCP 工作流。 HTML-first, Editor, 转换, MCP 源码可编辑 MCP 174",
+          "description": "HTML deck 转换与编辑工作区，支持浏览器本地处理、AI 辅助适配和面向 agent 修改的 MCP 工作流。 HTML-first, Editor, 转换, MCP 源码可编辑 MCP 175",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -908,7 +976,7 @@
             "open_issues": 0,
             "owner": "wengzige",
             "repo": "html-deck-editor",
-            "stars": 174,
+            "stars": 175,
             "topics": [
               "ai-slides",
               "anchor-deck",
@@ -947,7 +1015,7 @@
         {
           "node_type": "item",
           "title": "sandeco/mira-animator",
-          "description": "用于生成动画 HTML deck 和演示视频的多 agent 工作流；PolyForm Noncommercial 允许内容变现，但禁止转售 Mira 或将其嵌入商业软件。 HTML-first, Animation, 视频, Noncommercial 源码可编辑 Skill 253",
+          "description": "用于生成动画 HTML deck 和演示视频的多 agent 工作流；PolyForm Noncommercial 允许内容变现，但禁止转售 Mira 或将其嵌入商业软件。 HTML-first, Animation, 视频, Noncommercial 源码可编辑 Skill 255",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -960,7 +1028,7 @@
             "open_issues": 9,
             "owner": "sandeco",
             "repo": "mira-animator",
-            "stars": 253,
+            "stars": 255,
             "topics": []
           },
           "first_seen": "2026-08-29T02:28:16.028Z"
@@ -968,7 +1036,7 @@
         {
           "node_type": "item",
           "title": "pipipi-pikachu/PPTist",
-          "description": "网页幻灯片编辑器，支持模板式 AIPPT、面向 AI 的数据 schema、丰富画布编辑及 PPTX 导入导出；采用 AGPL-3.0，并可另行取得商业许可。 HTML-first, 应用, Editor, 转换, PPTX-native 可编辑 否 9,513",
+          "description": "网页幻灯片编辑器，支持模板式 AIPPT、面向 AI 的数据 schema、丰富画布编辑及 PPTX 导入导出；采用 AGPL-3.0，并可另行取得商业许可。 HTML-first, 应用, Editor, 转换, PPTX-native 可编辑 否 9,516",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -981,7 +1049,7 @@
             "open_issues": 17,
             "owner": "pipipi-pikachu",
             "repo": "PPTist",
-            "stars": 9513,
+            "stars": 9516,
             "topics": [
               "ai",
               "aippt",
@@ -1008,7 +1076,7 @@
         {
           "node_type": "item",
           "title": "Anionex/banana-slides",
-          "description": "基于 Nano Banana Pro 的原生 AI PPT 应用，支持从想法、大纲、素材或页面描述生成演示，并导出可编辑 PPT。 Image-first, 图片式, 应用, PDF, 视频 部分可编辑 否 16,101",
+          "description": "基于 Nano Banana Pro 的原生 AI PPT 应用，支持从想法、大纲、素材或页面描述生成演示，并导出可编辑 PPT。 Image-first, 图片式, 应用, PDF, 视频 部分可编辑 否 16,104",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -1021,7 +1089,7 @@
             "open_issues": 67,
             "owner": "Anionex",
             "repo": "banana-slides",
-            "stars": 16102,
+            "stars": 16104,
             "topics": [
               "ai-ppt-maker",
               "ai-slide-builder",
@@ -1040,7 +1108,7 @@
         {
           "node_type": "item",
           "title": "op7418/NanoBanana-PPT-Skills",
-          "description": "NanoBanana PPT Skills，用于自动生成高质量 PPT 图片和视频，支持智能转场和交互式播放。 Image-first, 图片式, 视频 图片式 Skill 3,393",
+          "description": "NanoBanana PPT Skills，用于自动生成高质量 PPT 图片和视频，支持智能转场和交互式播放。 Image-first, 图片式, 视频 图片式 Skill 3,394",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -1053,7 +1121,7 @@
             "open_issues": 8,
             "owner": "op7418",
             "repo": "NanoBanana-PPT-Skills",
-            "stars": 3393,
+            "stars": 3394,
             "topics": []
           },
           "first_seen": "2026-08-29T02:28:16.028Z"
@@ -1061,7 +1129,7 @@
         {
           "node_type": "item",
           "title": "GordenSun/GordenSuperPPTSkills",
-          "description": "Codex skills：先生成整页图片式演示，再重建为带图片背景、框架、图标和可编辑文本的分层 PPTX；仓库没有 LICENSE 文件，README 允许在署名后商用。 Image-first, 图片式, 转换 部分可编辑 Skill 2,322",
+          "description": "Codex skills：先生成整页图片式演示，再重建为带图片背景、框架、图标和可编辑文本的分层 PPTX；仓库没有 LICENSE 文件，README 允许在署名后商用。 Image-first, 图片式, 转换 部分可编辑 Skill 2,324",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -1074,7 +1142,7 @@
             "open_issues": 1,
             "owner": "GordenSun",
             "repo": "GordenSuperPPTSkills",
-            "stars": 2322,
+            "stars": 2324,
             "topics": []
           },
           "first_seen": "2026-11-21T23:57:28.083Z"
@@ -1110,7 +1178,7 @@
         {
           "node_type": "item",
           "title": "NyxTides/ppt-image-first",
-          "description": "面向 Codex、Claude Code 和 Opencode CLI 的 image-first PPT skill。 Image-first, 图片式 图片式 Skill 1,246",
+          "description": "面向 Codex、Claude Code 和 Opencode CLI 的 image-first PPT skill。 Image-first, 图片式 图片式 Skill 1,247",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -1123,7 +1191,7 @@
             "open_issues": 0,
             "owner": "NyxTides",
             "repo": "ppt-image-first",
-            "stars": 1246,
+            "stars": 1247,
             "topics": [
               "office",
               "powerpoint",
@@ -1137,7 +1205,7 @@
         {
           "node_type": "item",
           "title": "JuneYaooo/gpt-image2-ppt-skills",
-          "description": "使用 gpt-image-2 仿制 PPTX 版式并替换内容的 skill，附带多套精选风格。 Image-first, 图片式, 模板 图片式 Skill 1,495",
+          "description": "使用 gpt-image-2 仿制 PPTX 版式并替换内容的 skill，附带多套精选风格。 Image-first, 图片式, 模板 图片式 Skill 1,496",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -1150,7 +1218,7 @@
             "open_issues": 2,
             "owner": "JuneYaooo",
             "repo": "gpt-image2-ppt-skills",
-            "stars": 1495,
+            "stars": 1496,
             "topics": [
               "ai-ppt",
               "ai-ppt-skills",
@@ -1169,7 +1237,7 @@
         {
           "node_type": "item",
           "title": "ningzimu/codex-ppt-skill",
-          "description": "使用 gpt-image-2 生成图片式 PowerPoint deck 的 Codex skill。 Image-first, 图片式 图片式 Skill 8,222",
+          "description": "使用 gpt-image-2 生成图片式 PowerPoint deck 的 Codex skill。 Image-first, 图片式 图片式 Skill 8,246",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -1182,7 +1250,7 @@
             "open_issues": 3,
             "owner": "ningzimu",
             "repo": "codex-ppt-skill",
-            "stars": 8222,
+            "stars": 8246,
             "topics": [
               "agent-skills",
               "ai-ppt",
@@ -1228,7 +1296,7 @@
         {
           "node_type": "item",
           "title": "Pikapika260214/rw-consulting-ppt",
-          "description": "Codex skills：把粗糙的咨询材料做成 PNG 幻灯片和纯图片 PPTX，并用另一个 skill 逐页转成含原生文本、形状和裁图的 PPTX。 Image-first, 图片式, 转换 部分可编辑 Skill 574",
+          "description": "Codex skills：把粗糙的咨询材料做成 PNG 幻灯片和纯图片 PPTX，并用另一个 skill 逐页转成含原生文本、形状和裁图的 PPTX。 Image-first, 图片式, 转换 部分可编辑 Skill 576",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -1241,7 +1309,7 @@
             "open_issues": 4,
             "owner": "Pikapika260214",
             "repo": "rw-consulting-ppt",
-            "stars": 574,
+            "stars": 576,
             "topics": []
           },
           "first_seen": "2026-11-21T23:57:28.083Z"
@@ -1269,6 +1337,27 @@
             ]
           },
           "first_seen": "2026-11-19T01:31:34.677Z"
+        },
+        {
+          "node_type": "item",
+          "title": "Ronnie2025/codex-ppt-skill",
+          "description": "与 ningzimu/codex-ppt-skill 不同仓库的 Codex skill，面向中文商业汇报生成整页图片，并可把页面拆成可编辑 PPTX 元素或 SVG。 Image-first, 图片式, 转换 图片式 Skill 225",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "面向中文 toB 商业汇报的 Codex PPT 生图、元素重组与 SVG 拆解工作流",
+            "homepage": null,
+            "id": 1233109873,
+            "language": "Python",
+            "license": "MIT",
+            "last_commit": "2026-07-29T09:13:35Z",
+            "open_issues": 0,
+            "owner": "Ronnie2025",
+            "repo": "codex-ppt-skill",
+            "stars": 225,
+            "topics": []
+          },
+          "first_seen": "2026-11-29T00:50:40.070Z"
         },
         {
           "node_type": "item",
@@ -1336,7 +1425,7 @@
         {
           "node_type": "item",
           "title": "nexu-io/codex-slides",
-          "description": "图片原生的 Codex 幻灯片工作室，支持持久项目、研究、并行渲染、编辑和导出；内置社区预览仍受上游署名条款约束。 Image-first, 图片式, 应用, Codex, MCP 图片式 MCP 995",
+          "description": "图片原生的 Codex 幻灯片工作室，支持持久项目、研究、并行渲染、编辑和导出；内置社区预览仍受上游署名条款约束。 Image-first, 图片式, 应用, Codex, MCP 图片式 MCP 997",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -1349,7 +1438,7 @@
             "open_issues": 7,
             "owner": "nexu-io",
             "repo": "codex-slides",
-            "stars": 996,
+            "stars": 997,
             "topics": [
               "agent-skills",
               "ai-ppt",
@@ -1384,7 +1473,7 @@
         {
           "node_type": "item",
           "title": "hugohe3/ppt-master",
-          "description": "从文档、URL 和 Markdown 生成原生可编辑 PowerPoint 的 AI 工作流。 PPTX-native, 模板 可编辑 Skill 80,790",
+          "description": "从文档、URL 和 Markdown 生成原生可编辑 PowerPoint 的 AI 工作流。 PPTX-native, 模板 可编辑 Skill 80,975",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -1393,11 +1482,11 @@
             "id": 1113573066,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-20T08:41:50Z",
-            "open_issues": 2,
+            "last_commit": "2026-11-28T02:53:01Z",
+            "open_issues": 1,
             "owner": "hugohe3",
             "repo": "ppt-master",
-            "stars": 80797,
+            "stars": 80978,
             "topics": [
               "ai-agent",
               "aippt",
@@ -1416,7 +1505,7 @@
         {
           "node_type": "item",
           "title": "crazyykhllc-bit/CyberPPT",
-          "description": "Codex skill：用 ImageGen 蓝图锁定咨询页构图，再用 PptxGenJS 逐页重建为原生文本、形状、表格和图表，复杂视觉才按准入嵌入裁图。 PPTX-native, 转换 部分可编辑 Skill 1,958",
+          "description": "Codex skill：用 ImageGen 蓝图锁定咨询页构图，再用 PptxGenJS 逐页重建为原生文本、形状、表格和图表，复杂视觉才按准入嵌入裁图。 PPTX-native, 转换 部分可编辑 Skill 1,961",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -1429,7 +1518,7 @@
             "open_issues": 7,
             "owner": "crazyykhllc-bit",
             "repo": "CyberPPT",
-            "stars": 1958,
+            "stars": 1961,
             "topics": []
           },
           "first_seen": "2026-11-21T23:57:28.083Z"
@@ -1500,7 +1589,7 @@
         {
           "node_type": "item",
           "title": "Gabberflast/academic-pptx-skill",
-          "description": "面向学术演示的 Claude skill，强调行动标题、论证结构、图表纪律、引用规范和表达优先设计。 PPTX-native, 模板 可编辑 Skill 1,713",
+          "description": "面向学术演示的 Claude skill，强调行动标题、论证结构、图表纪律、引用规范和表达优先设计。 PPTX-native, 模板 可编辑 Skill 1,725",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -1513,7 +1602,7 @@
             "open_issues": 6,
             "owner": "Gabberflast",
             "repo": "academic-pptx-skill",
-            "stars": 1713,
+            "stars": 1725,
             "topics": [
               "academic",
               "academic-presentations",
@@ -1568,7 +1657,7 @@
         {
           "node_type": "item",
           "title": "zhouwei713/luobo-ppt",
-          "description": "使用 python-pptx 从零生成演示稿，或将已有 PPTX 美化为原生可编辑 PowerPoint 的 agent skill。 PPTX-native, 模板 可编辑 Skill 527",
+          "description": "使用 python-pptx 从零生成演示稿，或将已有 PPTX 美化为原生可编辑 PowerPoint 的 agent skill。 PPTX-native, 模板 可编辑 Skill 529",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -1581,7 +1670,7 @@
             "open_issues": 1,
             "owner": "zhouwei713",
             "repo": "luobo-ppt",
-            "stars": 527,
+            "stars": 529,
             "topics": [
               "agent-skills",
               "codex-skill",
@@ -1604,7 +1693,7 @@
             "id": 683734054,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-10-26T05:19:13Z",
+            "last_commit": "2026-11-28T18:22:07Z",
             "open_issues": 16,
             "owner": "barun-saha",
             "repo": "slide-deck-ai",
@@ -1637,7 +1726,7 @@
         {
           "node_type": "item",
           "title": "addsumtech/slides_maker",
-          "description": "将论文、代码仓库和文档生成原生可编辑 PPTX 的 agent skill，支持备注、图表和自动审核。 PPTX-native, 模板, 自动化, QA 可编辑 Skill 704",
+          "description": "将论文、代码仓库和文档生成原生可编辑 PPTX 的 agent skill，支持备注、图表和自动审核。 PPTX-native, 模板, 自动化, QA 可编辑 Skill 709",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -1650,7 +1739,7 @@
             "open_issues": 0,
             "owner": "addsumtech",
             "repo": "slides_maker",
-            "stars": 704,
+            "stars": 709,
             "topics": [
               "agent",
               "ai",
@@ -1711,6 +1800,31 @@
             "topics": []
           },
           "first_seen": "2026-11-19T01:31:34.677Z"
+        },
+        {
+          "node_type": "item",
+          "title": "hustcer/pptx-nova",
+          "description": "通过 xdoc 运行时创建、编辑、翻新、翻译和检查原生可编辑 PPTX 的 agent skill。 PPTX-native, 自动化, QA 可编辑 Skill 223",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "PowerPoint, rebuilt for agents. Not another slide generator. Create, edit, translate, and refurbish truly editable decks with DeckKit design systems, template-aware workflows, and visual QA. Powered by xdoc.",
+            "homepage": "https://structurify.io/en/",
+            "id": 1284699895,
+            "language": "JavaScript",
+            "license": "Apache-2.0",
+            "last_commit": "2026-11-28T16:07:39Z",
+            "open_issues": 5,
+            "owner": "hustcer",
+            "repo": "pptx-nova",
+            "stars": 224,
+            "topics": [
+              "agent",
+              "pptx",
+              "skills"
+            ]
+          },
+          "first_seen": "2026-11-29T00:50:40.070Z"
         },
         {
           "node_type": "item",
@@ -1857,7 +1971,7 @@
         {
           "node_type": "item",
           "title": "icip-cas/PPTAgent",
-          "description": "用于反思式 PowerPoint 生成的 agentic framework，支持 PPTX 导出、离线模式、WebUI、CLI 和 MCP。 PPTX-native, Agent, MCP, Research 可编辑 MCP 5,277",
+          "description": "用于反思式 PowerPoint 生成的 agentic framework，支持 PPTX 导出、离线模式、WebUI、CLI 和 MCP。 PPTX-native, Agent, MCP, Research 可编辑 MCP 5,279",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -1870,7 +1984,7 @@
             "open_issues": 17,
             "owner": "icip-cas",
             "repo": "PPTAgent",
-            "stars": 5277,
+            "stars": 5279,
             "topics": [
               "agent",
               "agentic-ai",
@@ -1886,7 +2000,7 @@
         {
           "node_type": "item",
           "title": "GordenSun/GordenPPTSkill",
-          "description": "通过结构化文本编辑和内置模板生成可编辑 PowerPoint 的 python-pptx skill；其中模板仅限个人、研究和非商业教育用途。 PPTX-native, 模板, 自动化 可编辑 Skill 4,254",
+          "description": "通过结构化文本编辑和内置模板生成可编辑 PowerPoint 的 python-pptx skill；其中模板仅限个人、研究和非商业教育用途。 PPTX-native, 模板, 自动化 可编辑 Skill 4,258",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -1899,7 +2013,7 @@
             "open_issues": 1,
             "owner": "GordenSun",
             "repo": "GordenPPTSkill",
-            "stars": 4254,
+            "stars": 4258,
             "topics": []
           },
           "first_seen": "2026-08-29T02:28:16.028Z"
@@ -1980,7 +2094,7 @@
             "open_issues": 1,
             "owner": "zouchenzhen",
             "repo": "thesis-defense-pptx-skill",
-            "stars": 283,
+            "stars": 284,
             "topics": [
               "agent-skill",
               "chinese",
@@ -2086,7 +2200,7 @@
         {
           "node_type": "item",
           "title": "bowenliang123/markdown-exporter",
-          "description": "Agent skill、Dify plugin 和 CLI，可将 Markdown 导出为 PPTX、DOCX、HTML、PDF 等格式，并支持模板。 PPTX-native, Markdown, 转换, 模板 可编辑 Skill 275",
+          "description": "Agent skill、Dify plugin 和 CLI，可将 Markdown 导出为 PPTX、DOCX、HTML、PDF 等格式，并支持模板。 PPTX-native, Markdown, 转换, 模板 可编辑 Skill 276",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -2099,7 +2213,7 @@
             "open_issues": 12,
             "owner": "bowenliang123",
             "repo": "markdown-exporter",
-            "stars": 275,
+            "stars": 276,
             "topics": [
               "agent-skills",
               "dify",
@@ -2118,7 +2232,7 @@
         {
           "node_type": "item",
           "title": "gitbrent/PptxGenJS",
-          "description": "用于创建 PowerPoint 的 JavaScript 库。 库, PPTX-native, 自动化 可编辑 否 6,421",
+          "description": "用于创建 PowerPoint 的 JavaScript 库。 库, PPTX-native, 自动化 可编辑 否 6,424",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -2131,7 +2245,7 @@
             "open_issues": 312,
             "owner": "gitbrent",
             "repo": "PptxGenJS",
-            "stars": 6421,
+            "stars": 6424,
             "topics": [
               "es6-powerpoint",
               "export-to-pptx",
@@ -2157,7 +2271,7 @@
         {
           "node_type": "item",
           "title": "open-xml-templating/docxtemplater",
-          "description": "通过占位符、循环和条件生成 DOCX 与 PPTX 的模板引擎；高级 PowerPoint 模块为商业模块。 库, 模板, 自动化, PPTX-native 可编辑 否 3,655",
+          "description": "通过占位符、循环和条件生成 DOCX 与 PPTX 的模板引擎；高级 PowerPoint 模块为商业模块。 库, 模板, 自动化, PPTX-native 可编辑 否 3,656",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -2170,7 +2284,7 @@
             "open_issues": 5,
             "owner": "open-xml-templating",
             "repo": "docxtemplater",
-            "stars": 3655,
+            "stars": 3656,
             "topics": [
               "docx",
               "docx-generation",
@@ -2192,7 +2306,7 @@
         {
           "node_type": "item",
           "title": "scanny/python-pptx",
-          "description": "用于创建和更新 PowerPoint 文件的 Python 库。 库, PPTX-native, 自动化 可编辑 否 3,596",
+          "description": "用于创建和更新 PowerPoint 文件的 Python 库。 库, PPTX-native, 自动化 可编辑 否 3,597",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -2205,7 +2319,7 @@
             "open_issues": 544,
             "owner": "scanny",
             "repo": "python-pptx",
-            "stars": 3596,
+            "stars": 3597,
             "topics": []
           },
           "first_seen": "2026-08-29T02:28:16.028Z"
@@ -2236,6 +2350,27 @@
             ]
           },
           "first_seen": "2026-08-29T02:28:16.028Z"
+        },
+        {
+          "node_type": "item",
+          "title": "Arinin77/image2editable-ppt",
+          "description": "把示意图、截图和论文插图重建为带原生文字、形状和连接线的可编辑 PowerPoint 的 Codex skill。 转换, 图片式, PPTX-native 可编辑 Skill 218",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "A Codex skill that rebuilds images, diagrams and paper figures into element-level editable PowerPoint, with attributed examples and visual checks.",
+            "homepage": null,
+            "id": 1430014668,
+            "language": "Python",
+            "license": "MIT",
+            "last_commit": "2026-10-27T02:28:48Z",
+            "open_issues": 0,
+            "owner": "Arinin77",
+            "repo": "image2editable-ppt",
+            "stars": 218,
+            "topics": []
+          },
+          "first_seen": "2026-11-29T00:50:40.070Z"
         },
         {
           "node_type": "item",
@@ -2362,7 +2497,7 @@
         {
           "node_type": "item",
           "title": "xiao24bei/xiaobei-skill-image-to-vba",
-          "description": "将学术图像和幻灯片截图重建为可编辑 Office shapes 与 VBA 代码的 agent skill。 转换, 图片式, VBA, PowerPoint, 自动化 可编辑 Skill 632",
+          "description": "将学术图像和幻灯片截图重建为可编辑 Office shapes 与 VBA 代码的 agent skill。 转换, 图片式, VBA, PowerPoint, 自动化 可编辑 Skill 637",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -2375,7 +2510,7 @@
             "open_issues": 2,
             "owner": "xiao24bei",
             "repo": "xiaobei-skill",
-            "stars": 632,
+            "stars": 637,
             "topics": [
               "academic-figures",
               "academic-ppt",
@@ -2404,7 +2539,7 @@
         {
           "node_type": "item",
           "title": "SlideSpeak/slidespeak-backend",
-          "description": "SlideSpeak 后端，支持 AI 总结、问答和 PowerPoint 创建流程。 后端, 自动化, 转换, PPTX-native, PDF 未确认 否 96",
+          "description": "SlideSpeak 后端，支持 AI 总结、问答和 PowerPoint 创建流程。 后端, 自动化, 转换, PPTX-native, PDF 未确认 否 95",
           "children": [],
           "repo_info": {
             "archived": true,
@@ -2417,7 +2552,7 @@
             "open_issues": 0,
             "owner": "SlideSpeak",
             "repo": "slidespeak-backend",
-            "stars": 96,
+            "stars": 95,
             "topics": [
               "chatgpt",
               "langchain",
@@ -2442,8 +2577,8 @@
             "id": 1171445085,
             "language": "C#",
             "license": "MIT",
-            "last_commit": "2026-11-03T00:03:02Z",
-            "open_issues": 50,
+            "last_commit": "2026-11-28T05:52:54Z",
+            "open_issues": 49,
             "owner": "trsdn",
             "repo": "mcp-server-ppt",
             "stars": 43,
@@ -2471,7 +2606,7 @@
         {
           "node_type": "item",
           "title": "ningzimu/image-to-editable-ppt-skill",
-          "description": "把幻灯片图片、PDF 和图片版 PPTX 转换为可编辑 PowerPoint deck 的 Codex skill。 转换, 图片式, PDF 可编辑 Skill 3,557",
+          "description": "把幻灯片图片、PDF 和图片版 PPTX 转换为可编辑 PowerPoint deck 的 Codex skill。 转换, 图片式, PDF 可编辑 Skill 3,572",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -2484,7 +2619,7 @@
             "open_issues": 1,
             "owner": "ningzimu",
             "repo": "image-to-editable-ppt-skill",
-            "stars": 3557,
+            "stars": 3572,
             "topics": [
               "codex",
               "codex-skill",
@@ -2569,7 +2704,7 @@
         {
           "node_type": "item",
           "title": "iOfficeAI/OfficeCLI",
-          "description": "面向 AI agent 的本地优先 Office CLI，可在无需 Microsoft Office 的情况下创建、检查、编辑、渲染和自动化 PowerPoint。 CLI, 自动化, PPTX-native, Preview 可编辑 Skill 33,636",
+          "description": "面向 AI agent 的本地优先 Office CLI，可在无需 Microsoft Office 的情况下创建、检查、编辑、渲染和自动化 PowerPoint。 CLI, 自动化, PPTX-native, Preview 可编辑 Skill 33,648",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -2579,10 +2714,10 @@
             "language": "C#",
             "license": "Apache-2.0",
             "last_commit": "2026-11-20T06:12:44Z",
-            "open_issues": 150,
+            "open_issues": 151,
             "owner": "iOfficeAI",
             "repo": "OfficeCLI",
-            "stars": 33637,
+            "stars": 33650,
             "topics": [
               "agent",
               "ai",
@@ -2840,7 +2975,7 @@
         {
           "node_type": "item",
           "title": "Ayushmaniar/powerpoint-mcp",
-          "description": "基于 pywin32 和 COM 自动化的 Windows PowerPoint MCP server，用于控制本机 PowerPoint。 MCP, 自动化, PowerPoint, COM 可编辑 MCP 130",
+          "description": "基于 pywin32 和 COM 自动化的 Windows PowerPoint MCP server，用于控制本机 PowerPoint。 MCP, 自动化, PowerPoint, COM 可编辑 MCP 131",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -2853,7 +2988,7 @@
             "open_issues": 3,
             "owner": "Ayushmaniar",
             "repo": "powerpoint-mcp",
-            "stars": 130,
+            "stars": 131,
             "topics": []
           },
           "first_seen": "2026-08-29T02:28:16.028Z"
@@ -2903,7 +3038,7 @@
         {
           "node_type": "item",
           "title": "ferdinandobons/brand-docs",
-          "description": "Office 模板自动化 skills，可提取可复用品牌 profile，并通过确定性与视觉 QA 生成同格式 PowerPoint、Word 和 Excel 文件。 模板, 自动化, PPTX-native, QA, Office 可编辑 Skill 306",
+          "description": "Office 模板自动化 skills，可提取可复用品牌 profile，并通过确定性与视觉 QA 生成同格式 PowerPoint、Word 和 Excel 文件。 模板, 自动化, PPTX-native, QA, Office 可编辑 Skill 307",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -2916,7 +3051,7 @@
             "open_issues": 0,
             "owner": "ferdinandobons",
             "repo": "brand-docs",
-            "stars": 306,
+            "stars": 307,
             "topics": [
               "ai-document-generation",
               "claude-code-plugin",
@@ -2994,7 +3129,7 @@
         {
           "node_type": "item",
           "title": "icebird1998/scientific-illustrator",
-          "description": "Codex plugin，可将科研参考图分阶段重建为可编辑的 PowerPoint、WPS 或 draw.io 对象，并执行检查与修正。 Plugin, MCP, 自动化, PowerPoint, 转换, QA 可编辑 MCP 1,027",
+          "description": "Codex plugin，可将科研参考图分阶段重建为可编辑的 PowerPoint、WPS 或 draw.io 对象，并执行检查与修正。 Plugin, MCP, 自动化, PowerPoint, 转换, QA 可编辑 MCP 1,029",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -3007,7 +3142,7 @@
             "open_issues": 8,
             "owner": "icebird1998",
             "repo": "scientific-illustrator",
-            "stars": 1027,
+            "stars": 1029,
             "topics": [
               "codex",
               "drawio",
@@ -3098,7 +3233,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T02:13:52.531Z",
+    "last_updated": "2026-11-29T00:50:40.070Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of AI PPT, PowerPoint automation, PPTX editing, and slide workflow tools.",
@@ -3106,7 +3241,7 @@
       "id": 1247981517,
       "language": "Python",
       "license": "NOASSERTION",
-      "last_commit": "2026-11-28T01:27:08Z",
+      "last_commit": "2026-11-28T23:40:09Z",
       "open_issues": 0,
       "owner": "ningzimu",
       "repo": "awesome-ai-ppt",
@@ -3124,7 +3259,7 @@
         "slides"
       ]
     },
-    "original_repository_sha": "ca1d286c8f757bd6e0974a4a5aa82c03b3c23384",
+    "original_repository_sha": "f25ab74ea07bcd11ff8c769f6fedc4769f677d3e",
     "enhanced_repository": "enhansome/enhansome-ai-ppt",
     "enhanced_repository_description": null,
     "title": "Awesome AI PPT with stars"
